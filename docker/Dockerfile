@@ -1,6 +1,6 @@
 # Development environment
 # -----------------------
-FROM node:latest
+FROM node:22.24.0
 WORKDIR /webpack
 
 COPY package*.json ./
